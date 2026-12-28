@@ -10,9 +10,9 @@ Buka folder `Source Code` > Unduh file `eda-2022-ukraine-russian-war.ipynb`
 
 ### 2. Unduh File Data (.csv)
 Dalam folder `Source Code` > Buka folder `Data` > Download ketiga file .csv yaitu:
-A. `russia_losses_equipment.csv`
-B. `russia_losses_equipment_correction.csv`
-C. `russia_losses_personnel.csv`
+- `russia_losses_equipment.csv`
+- `russia_losses_equipment_correction.csv`
+- `russia_losses_personnel.csv`
 
 ### 3. Upload Source Code Ke Google Colab
 Buka Google Colab (Login terlebih dahulu jika diperlukan) > Notebook Baru > File > Buka notebook > Upload > Cari dan pilih source code `eda-2022-ukraine-russian-war.ipynb` yang telah diunduh pada tahap 1.
