@@ -9,7 +9,7 @@ Final Project ini bertujuan menerapkan konsep Aljabar Linear dalam pengolahan da
 Buka folder `Source Code` > Unduh file `eda-2022-ukraine-russian-war.ipynb`
 
 ### 2. Unduh File Data (.csv)
-Dalam folder `Source Code` > Buka folder `Data` > Download ketiga file .csv yaitu:
+Dalam folder `Source Code` > Buka folder `Data Files` > Download ketiga file .csv yaitu:
 - `russia_losses_equipment.csv`
 - `russia_losses_equipment_correction.csv`
 - `russia_losses_personnel.csv`
